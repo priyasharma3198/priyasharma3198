@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- Animated Header Wave Banner with Outfit Font & Twinkling Animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=240&section=header&text=Priya%20Kumari&fontSize=48&fontAlignY=36&desc=Senior%20DevSecOps%20%26%20Cloud%20Infrastructure%20Engineer&descFontSize=20&descAlignY=58&animation=twinkling&font=Outfit" width="100%" alt="Priya Kumari Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=240&section=header&text=Priya%20Kumari&fontSize=48&fontAlignY=36&desc=Senior%20DevSecOps%20Engineer%20%E2%80%A2%20Cloud%20Infrastructure%20Engineer&descFontSize=20&descAlignY=58&animation=twinkling&font=Outfit" width="100%" alt="Priya Kumari Header Banner" />
 
 <!-- Dynamic Animated Typing SVG #1: Senior Professional Titles (Space Grotesk Font) -->
 <a href="https://github.com/priyasharma3198">
