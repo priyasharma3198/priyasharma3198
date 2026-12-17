@@ -5,8 +5,8 @@
 
 <div align="center">
 
-<!-- Animated Header Wave Banner with Outfit Font & Twinkling Animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=240&section=header&text=Priya%20Kumari&fontSize=50&fontAlignY=36&desc=DevOps%20Engineer%20%E2%80%A2%20SRE%20%E2%80%A2%20AWS%20%26%20Azure%20Cloud%20Infrastructure%20Engineer&descFontSize=19&descAlignY=58&animation=twinkling&font=Outfit" width="100%" alt="Priya Kumari Header Banner" />
+<!-- Custom DevOps Lifecycle Header Banner (Hosted directly in repo for 100% reliable rendering) -->
+<img src="assets/header-banner.svg" width="100%" alt="Priya Kumari DevOps Header Banner" />
 
 <!-- Dynamic Animated Typing SVG #1: Senior Professional Titles (Space Grotesk Font) -->
 <a href="https://github.com/priyasharma3198">
@@ -64,8 +64,8 @@
 
 </div>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=4&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -142,8 +142,8 @@ Hi! I'm **Priya Kumari** — a **DevOps, DevSecOps & Cloud Infrastructure Engine
   </tr>
 </table>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -185,8 +185,8 @@ Hi! I'm **Priya Kumari** — a **DevOps, DevSecOps & Cloud Infrastructure Engine
   </tr>
 </table>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -243,8 +243,8 @@ Hi! I'm **Priya Kumari** — a **DevOps, DevSecOps & Cloud Infrastructure Engine
   </tr>
 </table>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -310,8 +310,8 @@ graph TD
   </tbody>
 </table>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -360,8 +360,8 @@ flowchart LR
 3. **Private Middleman (`Internal Load Balancer`):** Balances requests from the **2x Frontend VMs** across the **2x Backend VMs** strictly inside the private VNet.
 4. **Tier Firewalls (`Subnet NSGs` + `Azure Firewall`):** Each subnet (`Frontend`, `Backend`, `Database`) has its own **Network Security Group (NSG)** so only approved ports can talk between tiers, while **India VPN Gateway** secures hybrid connectivity.
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -433,8 +433,8 @@ sequenceDiagram
     Backend->>KV: Fetch DB Credentials & TLS Certificates Securely
 ```
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -467,8 +467,8 @@ sequenceDiagram
 * **Shift-Left Security & Cost Gates:** Automated **Checkov** + custom Python guardrails verify **WAF v2, Front Door, Firewall, NSGs, Bastion, Key Vault & Azure Policy**, while **Infracost** estimates India & USA cost deltas before merge.
 * **Zero Configuration Drift:** Scheduled `terraform plan -detailed-exitcode` drift checks plus **Python (`boto3`) & Bash** remediation scripts keep `dev`, `staging/uat`, and `prod` identical.
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -526,8 +526,8 @@ flowchart LR
   </tbody>
 </table>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -562,8 +562,8 @@ flowchart LR
   </tr>
 </table>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -583,8 +583,8 @@ flowchart LR
 
 </div>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -626,8 +626,8 @@ flowchart LR
 
 </div>
 
-<!-- Animated Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24,32,45&height=3&section=header" width="100%" alt="Divider" />
+<!-- Gradient Divider -->
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ---
 
@@ -643,7 +643,7 @@ Open to **Senior DevOps Engineer, DevSecOps Engineer, Site Reliability Engineer 
 
 <br/>
 
-<!-- Animated Footer Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24,32,45&height=110&section=footer" width="100%" alt="Footer Banner" />
+<!-- Custom Footer Wave Banner -->
+<img src="assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 
 </div>
